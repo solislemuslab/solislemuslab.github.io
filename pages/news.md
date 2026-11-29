@@ -11,6 +11,8 @@ description: Solis-Lemus lab
 
 ### 2026
 
+- Former lab members with tenure-track positions starting in Fall 2026! Dr Yunyi Shen joined [Baskin School of Engineering](https://engineering.ucsc.edu/news/new-faculty-2026-27/) at UC Santa Cruz and Dr. Sungsik Kong joined Sejong University. Very proud!
+
 - Very honored to write the phylogenetic networks perspective for the 75th anniversary of the Systematic Biology journal. Check out the paper [here](https://academic.oup.com/sysbio/article-abstract/75/6/1033/8729353?redirectedFrom=fulltext) (or email me for open access)!
 
 - Check out the complete special edition ["Branching out: Resolving plant evolution through phylogenetic networks"](https://bsapubs.onlinelibrary.wiley.com/toc/21680450/2026/14/3) in the journal of Applications in Plant Sciences, including [editorial](https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/aps3.70065) by George Tiley and me!
